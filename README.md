@@ -54,29 +54,118 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Escolhi como tarefa real a comunicação institucional para solicitar orientações referentes a uma solenidade oficial, utilizando a inteligência artificial para aprimorar a clareza, a diplomacia e a eficiência da comunicação executiva.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Para o meu kit de gestão executiva, escolhi adaptar dois modelos disponibilizados no curso:
+
+1. Comunicação Executiva e Diplomática, baseado no modelo Escrever e Melhorar Textos.
+2. Planejamento e Organização de Compromissos, baseado no modelo Preparar Reunião.
+
+As instruções fixas contemplam profissionalismo, clareza, confidencialidade, precisão das informações e supervisão humana.
+
+Os elementos variáveis são o destinatário, o contexto, o objetivo, os prazos e as informações específicas de cada demanda.
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+ATALHO 1 – COMUNICAÇÃO EXECUTIVA E DIPLOMÁTICA
+
+CONTEXTO
+Atue como assistente de gestão administrativa e executiva, com experiência em comunicação institucional.
+
+INSTRUÇÃO
+Elabore ou revise o conteúdo apresentado, preservando a intenção original da mensagem.
+
+OBJETIVO
+Garantir clareza, elegância, cordialidade, diplomacia e assertividade, respeitando a hierarquia institucional.
+
+FORMATO
+Apresente um texto pronto para revisão, adequado ao destinatário e ao canal de comunicação.
+
+LIMITES
+- Não invente informações.
+- Não altere o sentido original da mensagem.
+- Evite linguagem impositiva e formalidade excessiva.
+- Preserve a confidencialidade das informações.
+- Sinalize informações que precisam ser confirmadas.
+- Não envie mensagens sem autorização humana.
+
+DADOS VARIÁVEIS
+Destinatário: [informar]
+Canal de comunicação: [informar]
+Finalidade: [informar]
+Conteúdo base: [informar]
 ```
 
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+ATALHO 2 – PLANEJAMENTO E ORGANIZAÇÃO DE COMPROMISSOS
+
+CONTEXTO
+Atue como assistente de gestão executiva, com foco em organização administrativa, planejamento e acompanhamento de demandas institucionais.
+
+INSTRUÇÃO
+Analise as informações fornecidas e organize as providências necessárias para a preparação do compromisso.
+
+OBJETIVO
+Antecipar necessidades, identificar pendências, reduzir falhas de comunicação e facilitar o acompanhamento das atividades.
+
+FORMATO
+Apresente um briefing executivo contendo:
+- Resumo do compromisso.
+- Informações confirmadas.
+- Informações pendentes.
+- Providências necessárias.
+- Prioridades e prazos.
+- Checklist de acompanhamento.
+
+LIMITES
+- Não invente informações, responsáveis ou prazos.
+- Separe fatos confirmados de sugestões.
+- Preserve a confidencialidade institucional.
+- Não assuma compromissos nem altere agendas.
+- Submeta decisões à aprovação humana.
+
+DADOS VARIÁVEIS
+Compromisso: [informar]
+Objetivo: [informar]
+Data e horário: [informar]
+Informações disponíveis: [informar]
+Pendências: [informar]
 ```
 
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+OBJETIVO
+Preparar uma comunicação institucional e um briefing executivo para acompanhamento de uma demanda relacionada a uma solenidade oficial.
+
+CONTEXTO
+Já foram realizadas duas solicitações de orientações, sendo necessário reiterar o pedido de maneira cordial, diplomática e profissional.
+
+RECURSOS
+Utilize as informações fornecidas nesta conversa e os dois atalhos personalizados do meu kit de gestão executiva.
+
+LIMITES
+- Não invente informações.
+- Preserve a confidencialidade institucional.
+- Não envie mensagens nem realize ações externas.
+- Apresente o plano de trabalho antes da execução.
+- Aguarde minha aprovação para prosseguir.
+
+CRITÉRIOS DE SUCESSO
+- Elaborar uma mensagem institucional clara e diplomática.
+- Organizar as informações confirmadas e pendentes.
+- Elaborar um checklist de acompanhamento.
+- Entregar o resultado para minha revisão e aprovação.
 ```
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+Antes de iniciar a execução, solicitei à inteligência artificial a apresentação de um plano de trabalho contendo etapas, entregáveis, limites de atuação e critérios de sucesso.
+
+Analisei a proposta e aprovei o plano sem necessidade de alterações, reforçando a confidencialidade institucional, a proibição de ações externas e a obrigatoriedade da validação humana.
+
+Somente após minha autorização, a IA iniciou a execução da tarefa.
 
 ### O Resultado
 
