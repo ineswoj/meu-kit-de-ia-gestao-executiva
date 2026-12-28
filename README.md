@@ -169,8 +169,28 @@ Somente após minha autorização, a IA iniciou a execução da tarefa.
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+Após a aprovação do plano de trabalho, a inteligência artificial executou a tarefa utilizando os dois atalhos personalizados do meu kit.
+
+Foram produzidos três entregáveis:
+
+- Minuta de e-mail institucional com linguagem clara, cordial e diplomática.
+- Briefing executivo com informações confirmadas, pendências e sugestões de providências.
+- Checklist para acompanhamento da demanda.
+
+A IA respeitou os limites estabelecidos, preservando a confidencialidade institucional e não realizando envios de mensagens ou outras ações externas.
+
+O resultado foi disponibilizado para minha revisão e validação final.<img width="750" height="855" alt="imagem 10" src="https://github.com/user-attachments/assets/7be97cf7-369b-4b51-8f9c-d3bae29411cc" />
+<img width="739" height="1600" alt="imagem 9" src="https://github.com/user-attachments/assets/4072e8a1-99ab-4340-9fd5-6bcf38743c83" />
+<img width="739" height="1600" alt="imagem 8" src="https://github.com/user-attachments/assets/dc7e2f7b-f472-42e1-ab22-cf3d7f9092f6" />
+<img width="749" height="726" alt="imagem 7" src="https://github.com/user-attachments/assets/deed0ba8-8158-4786-ab9b-d33b6b4ae6fd" />
+<img width="746" height="718" alt="imagem 6" src="https://github.com/user-attachments/assets/7e00598b-6651-48f7-8736-ada033996d63" />
+<img width="749" height="1108" alt="imagem 5" src="https://github.com/user-attachments/assets/028b23e5-569a-4a50-ab71-d65f5e04c49b" />
+<img width="749" height="864" alt="imagem 4" src="https://github.com/user-attachments/assets/2a4f792e-e18a-4d8f-9ace-51d3c7820f82" />
+<img width="749" height="1150" alt="imagem 3" src="https://github.com/user-attachments/assets/8c2eb3ea-6925-47d3-a99f-bce194c7278a" />
+<img width="749" height="988" alt="imagem 2" src="https://github.com/user-attachments/assets/701a18f8-79c0-44c8-988a-eb47d688cb06" />
+<img width="749" height="1120" alt="imagem 1" src="https://github.com/user-attachments/assets/e0ad4bc2-33bd-421b-8828-ad48a59556ec" />
+
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Iniciei o curso buscando ampliar meus conhecimentos sobre IA e me surpreendi com as possibilidades de automação, skills, agentes e integrações via MCP. Para este primeiro projeto, optei por uma tarefa mais simples, relacionada à minha rotina profissional, priorizando o aprendizado e a segurança na execução. Meu próximo desafio é aprofundar esses conhecimentos e aplicá-los com maior autonomia na gestão executiva.
